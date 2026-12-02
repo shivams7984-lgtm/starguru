@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808"><title>StarGuru | Cricket Live Scores</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="star">★</span> STAR<span>GURU</span></a>
+  <nav><a href="#live">Live Scores</a><a href="#upcoming">Upcoming</a><a href="#news">News</a></nav>
+  <button class="outline" id="loginOpen">Login</button>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">THE HOME OF CRICKET</p><h1>Every match.<br><span>Every moment.</span></h1>
+    <p class="muted">Live cricket scores, match updates and results — all in one place.</p>
+    <a class="goldbtn" href="#live">Explore scores</a></div>
+    <div class="hero-mark">SG<span>★</span></div>
+  </section>
+  <section class="ad-slot" id="adTop"><small>ADVERTISEMENT</small><span>Advertisement space</span></section>
+  <section id="live" class="section">
+    <div class="section-head"><div><p class="eyebrow">DON'T MISS A BALL</p><h2>Live matches</h2></div><button class="outline" id="refresh">Refresh scores ↻</button></div>
+    <div id="matches" class="match-grid"><div class="empty">Loading live scores…</div></div>
+    <p class="tiny" id="apiStatus">Scores will appear here when the CricketData API is configured.</p>
+  </section>
+  <section id="upcoming" class="section"><p class="eyebrow">WHAT'S NEXT</p><h2>Upcoming matches</h2><div class="empty">Upcoming fixtures will appear when supported by your API plan.</div></section>
+  <section class="ad-slot" id="adMiddle"><small>ADVERTISEMENT</small><span>Advertisement space</span></section>
+  <section id="news" class="section"><p class="eyebrow">FROM THE WORLD OF CRICKET</p><h2>Cricket updates</h2><div class="empty">Cricket news section — connect your preferred news source to publish updates.</div></section>
+</main>
+<footer><span class="brand">STAR<span>GURU</span></span><span>Independent cricket information platform.</span><span>Scores may be delayed. Data subject to provider availability.</span></footer>
+
+<div class="modal hidden" id="loginModal"><div class="dialog"><button class="close" data-close>×</button><p class="eyebrow">WELCOME BACK</p><h2>Login</h2><p class="muted">Account login needs a secure authentication provider before public launch.</p><label>Email<input type="email" id="email" placeholder="you@example.com"></label><label>Password<input type="password" id="password" placeholder="Password"></label><button class="goldbtn full" id="loginSubmit">Continue</button><p class="tiny" id="loginMessage">Demo interface only — no account is created.</p></div></div>
+<div class="modal hidden" id="adminModal"><div class="dialog wide"><button class="close" data-close>×</button><p class="eyebrow">SITE MANAGEMENT</p><h2>Admin panel (preview)</h2><p class="warning">Preview only: ad settings are saved in this browser. This is NOT secure admin authentication and must not be used as a public admin system.</p>
+<label>Ad banner image URL<input id="adImage" placeholder="https://example.com/banner.jpg"></label><label>Ad click-through URL<input id="adLink" placeholder="https://example.com"></label><label>Ad placement<select id="adPlacement"><option value="adTop">Top banner</option><option value="adMiddle">Middle banner</option></select></label>
+<div class="actions"><button class="goldbtn" id="saveAd">Save advertisement</button><button class="outline" id="clearAds">Remove all ads</button></div><div id="adList" class="ad-list"></div></div></div>
+<script src="/app.js"></script>
+</body></html>
